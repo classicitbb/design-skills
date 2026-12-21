@@ -32,7 +32,7 @@ class LayoutTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             p=Path(d)/"sample.dxf";build_demo.build(p);doc=ezdxf.readfile(p)
             self.assertFalse(doc.audit().errors);self.assertEqual(doc.units,4)
-            hs=hatch.inspect_doc(doc);self.assertEqual(len(hs),1);self.assertTrue(hs[0]["associative_flag"]);self.assertEqual(len(hs[0]["paths"]),2);self.assertTrue(all(len(x["source_handles"])==1 for x in hs[0]["paths"]));self.assertEqual(hs[0]["warnings"],["multiple loops: verify containment, islands and plot"])
+            hs=hatch.inspect_doc(doc);self.assertEqual(len(hs),1);self.assertTrue(hs[0]["associative_flag"]);self.assertEqual(hs[0]["hatch_style"],0);self.assertEqual(hs[0]["paths"][1]["flags"]&16,16);self.assertEqual(len(hs[0]["paths"]),2);self.assertTrue(all(len(x["source_handles"])==1 for x in hs[0]["paths"]));self.assertEqual(hs[0]["warnings"],["multiple loops: verify containment, islands and plot"])
             ls=layout.inspect_doc(doc,1,1);self.assertEqual(len(ls),2)
             for row in ls:
                 self.assertEqual(row["paper_plot_scale"],[1.0,1.0]);self.assertEqual(row["paper_width"],420);self.assertEqual(row["paper_height"],297)

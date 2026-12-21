@@ -51,7 +51,7 @@ def inspect_doc(doc):
         if not paths:warnings.append("no loop")
         if not h.dxf.solid_fill and h.dxf.pattern_scale<=0:warnings.append("nonpositive pattern scale")
         if len(paths)>1:warnings.append("multiple loops: verify containment, islands and plot")
-        results.append({"handle":h.dxf.handle,"owner":h.dxf.owner,"layer":h.dxf.layer,"pattern":h.dxf.pattern_name,"pattern_scale":h.dxf.pattern_scale,"angle":h.dxf.pattern_angle,"solid":bool(h.dxf.solid_fill),"associative_flag":bool(h.dxf.associative),"paths":paths,"status":"HOLD" if warnings else "inventory checks clear; native association and plot not verified","warnings":warnings})
+        results.append({"handle":h.dxf.handle,"owner":h.dxf.owner,"layer":h.dxf.layer,"pattern":h.dxf.pattern_name,"pattern_scale":h.dxf.pattern_scale,"hatch_style":h.dxf.hatch_style,"angle":h.dxf.pattern_angle,"solid":bool(h.dxf.solid_fill),"associative_flag":bool(h.dxf.associative),"paths":paths,"status":"HOLD" if warnings else "inventory checks clear; native association and plot not verified","warnings":warnings})
     return results
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("file",type=Path);a=p.parse_args()
