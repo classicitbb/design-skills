@@ -1,0 +1,20 @@
+# 10 Room planning and field measurements
+
+## Capture
+Record floor datum and finished levels, actual wall faces at floor/counter/head height, diagonals, ceiling heights, columns and beams, window heads/sills/reveals and actual operable aperture, door clear openings and swings, thresholds, existing services and fixtures, water ingress and damp. Label photo/view/datum. For cabinet openings obtain multiple widths/heights and diagonals; if inconsistent, record minimum and variation rather than rounding. Do not equate photo scaling to surveyed geometry.
+
+## Test by occupancy scenario
+- Trace street/garage to entry, entry to private rooms, grocery carrying, cooking, laundry, toilet, bathing, guests, nighttime and emergency paths. Consider carrying bulky furniture through doors and stair turns.
+- Identify pinch points by actual perpendicular distance between finished faces and protrusions; measure clear doorway with leaf open and hardware where applicable. Swing doors as arcs/sectors, use furniture footprints and operating envelopes. Check collision of adjacent doors, handles, wardrobes and windows, including curtains and open drawers.
+- Nominal dimensions are not ergonomic facts: prefer actual furniture and human use envelopes. If no product selected, show design allowance as assumed; label commercial mattress sizes by market rather than presuming.
+- Establish an explicit project target for walkways (e.g. 900 mm primary route as an ordinary non-accessible design target, higher where task/accessibility requires). This is a provisional design choice, not a regulatory limit. Recheck the actual applicable egress/access standard. Routes must remain traversable with chairs pulled back and wardrobes used.
+- Bedrooms: bed/mattress and frame actual sizes; bedside uses; wardrobes including door/drawer operation, recessed storage, lighting and electrical. Test entry swing vs bed or closet. Allow circulation both sides of main bed as brief warrants (e.g. 750 mm preferred each side subject to actual use; not legal standard). Avoid window, or AC blowing directly on bed, and preserve egress/child safety.
+- Living/dining: seating count based on actual chair width and occupied envelope, not table edge. Check sofa arrangement, TV glare/sightline, rug anchorage, passage route, chair pull-back and walk-behind. Test carrying a tray through service route. Define a design allowance of 900 mm from table edge to obstruction for chair motion and >1000 mm where frequent through traffic is planned; verify actual chairs and occupant needs, not a mandatory minimum.
+- Entry: shoe/storage, keys, safe path, door clearance, weather transition. Mudroom/garage: door swing around parked vehicle doors, safe pedestrian route, vehicle/service clearance; avoid storage blocking required stair/escape routes.
+- Home office: workstation depth from selected equipment, chair roll-out and access, glare and power/network; no pinch points at door.
+- Multi-generation/children: growth/adaptability, safe storage access, supervision and anchored furniture; verify window safety and egress together; controls at appropriate heights.
+- Storage: inventory household items (hanging, folded, bedding, luggage, cleaning, waste); plan shelves, drawers and access; don't bury shutoffs or equipment inside inaccessible cabinets.
+- Commercial interiors: establish occupancy/use, egress, public accessibility and fire requirements independently; this residential guide does not determine compliance.
+
+## Drawing QA
+For every room keep a row: ID, finished dimensions + area, ceiling, doors/windows ID, required vs measured access/ventilation, furniture selection or assumed proxy, constraints and issue code, revision. In plan show actual wall line and finished dimension, not a repeated nominal tag. Verify openings against elevations and schedule; if shifted, update all views and 3D component positions and test other floors/service connections. Inspect plot at intended scale. Field measurement register: unique point/opening ID, datum, date, measured by, minimum/maximum, evidence, deviation, verification.

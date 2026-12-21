@@ -1,0 +1,5 @@
+[
+  {"id":"K01 work aisle", "measured_mm":1220, "minimum_mm":1219, "basis":"project multiple-cook NKBA earlier published advisory target", "measurement_verified":true, "criterion_applicable":true},
+  {"id":"K02 fridge service", "measured_mm":null, "minimum_mm":null, "basis":"pending selected appliance data", "measurement_verified":false, "criterion_applicable":false},
+  {"id":"K03 occupied chair passage", "measured_mm":780, "minimum_mm":900, "basis":"chosen circulation design target, not code", "measurement_verified":true, "criterion_applicable":true}
+]
