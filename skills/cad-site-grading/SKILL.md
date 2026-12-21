@@ -1,0 +1,12 @@
+---
+name: cad-site-grading
+description: Present and audit civil site grading in metric CAD plans, profiles and sections with existing/proposed contours, spot levels, slope arrows, cut/fill, retaining and drainage, and coordinated legends and plot proofs. Does not certify survey or hydraulic/structural design.
+---
+
+# Site grading presentation
+1. Read the actual survey, declared horizontal/vertical units, datum, limits, breaklines, road/reserve and utility constraints, drainage/receptor, floor levels, entrances and approval conditions. Separate measured existing terrain from proposed, assumed or interpolated data. Do not derive survey elevations from image/GPS-only or invented values. Stop volumetric and final grading claims until suitable surfaces are verified.
+2. Read [grading drawing procedure](references/presentation.md) and [earthworks and drainage checks](references/earthworks.md). Preserve existing CAD surface objects, boundaries and originals. Use Civil 3D native surfaces if available/appropriate; a DXF export is a derivative, not a parametric surface.
+3. Display existing vs proposed clearly using distinct layers and line conventions, major/minor intervals, labels and spot levels at controlling points. Show only valid surface coverage; mask outside bounds and holes. Use downslope arrows with measured rise/run, consistent datum and grade %, readable legend and key; cut/fill analysis overlay separate from material hatches and engineered quantities.
+4. Evaluate flow and exceedance path, surface grade away from openings, driveway vertical transitions/swept path, garage and accessible pedestrian thresholds, retaining edges, drainage and legal outlet. Coordinate with landscape-design-library, cad-hatching and cad-layout-driving skills. Issue design holds for missing geotechnical, hydraulic, civil engineer, survey or relevant authority decisions.
+5. Use [scripts/grading_checks.py](scripts/grading_checks.py) for deterministic slope, spot-elevation comparison and paired triangular-surface volumetric checks. The tool uses explicit millimetres, calculates signed slope and splits cut/fill for a common XY triangle; it is not a TIN creator, survey validator or earthworks estimate on arbitrary grids. Document working assumptions and add no fabricated points.
+6. Deliver editable plan/section and legend, spot/invert and levels register, quantities with explicit volume assumptions, source/date, hold list and a true plot proof.

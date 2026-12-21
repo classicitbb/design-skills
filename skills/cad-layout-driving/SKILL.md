@@ -1,0 +1,13 @@
+---
+name: cad-layout-driving
+description: Programmatically inspect, create, update and audit AutoCAD-style drawing sheets, paper layouts, viewports, plot/page setups, titleblocks and model-space dimensions with verified scales, clipping and native PDF proofs. Use for sheet automation and coordinated drawings, not unattended live edits.
+---
+
+# CAD layout driving
+
+1. Read existing project CAD standards and latest native DWG/template. Confirm exact document path/revision, application/version, local CAD capability and user authorization. Preserve source and user session, use isolated review copy or explicitly authorized open draft. Do not weaken trusted-file/security settings or kill running CAD.
+2. Read [layout/viewport placement](references/layouts.md), [native CAD driving and plotting](references/native-driving.md), and [sheet QA and release](references/qa.md). Use existing installed cad-drawings skill for general DXF/DWG analysis and rendering if available; no unknown binaries.
+3. Inventory layouts, page settings, sheets/index, viewports, titleblock/fields and handles, working model extents, layers, dimensions and plot resources. Calculate actual viewport scale from paper/model unit ratio; verify known real model distance on intended sheet. Plan targets: stable layout IDs titles, paper dimensions/margins, viewport bounds, model center, height, clip, twist/scale, layer state, lock, annotation scale. Review view placement and title/footer separation before changes.
+4. Change only selected sheet/viewport/title fields; match handles plus object type/owner and expected geometric state before mutation. Preserve model geometry, schedule/text associations, existing xrefs, native blocks and dimension values. Use handles and per-operation result record. Programmatic native CAD preferred over clicking.
+5. [scripts/layout_audit.py](scripts/layout_audit.py) gives read-only DXF layout and viewport inventory, measured 2D rectangular viewport ratio and visible bounds, locks and layer freezes, with explicit model/paper unit input for ambiguous drawings. Does not certify custom clipped/perspective views, margins or output. [scripts/build_demo.py](scripts/build_demo.py) builds two isolated synthetic grading/material review sheets on an explicit unused DXF path, not the live drawing.
+6. After saving a review copy, re-read DWG/native/DXF round-trip as appropriate, verify expected changes/no deletion, plot actual page setup to new proof PDF, inspect every page at intended scale, verify dimensions and all corresponding plans/elevations/sections, issue only authorized review or final status.
