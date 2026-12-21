@@ -1,0 +1,828 @@
+{
+  "version": "0.2.0",
+  "domain": "furnishing",
+  "units": "mm",
+  "license": "MIT",
+  "source_author": "Design Skills contributors",
+  "source_revision": "0.2.0",
+  "source_url": "https://github.com/classicitbb/design-skills",
+  "notes": "Original nominal concept dimensions. Not manufacturer, surveyed, plant species, hydraulic, electrical or clearance verification.",
+  "assets": [
+    {
+      "id": "FURN_BED_SINGLE",
+      "category": "BED",
+      "kind": "bed",
+      "width_mm": 1000,
+      "depth_mm": 2050,
+      "height_mm": 1000,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_BED_DOUBLE",
+      "category": "BED",
+      "kind": "bed",
+      "width_mm": 1450,
+      "depth_mm": 2050,
+      "height_mm": 1050,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_BED_QUEEN",
+      "category": "BED",
+      "kind": "bed",
+      "width_mm": 1600,
+      "depth_mm": 2100,
+      "height_mm": 1100,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_BED_KING",
+      "category": "BED",
+      "kind": "bed",
+      "width_mm": 1900,
+      "depth_mm": 2100,
+      "height_mm": 1150,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_BED_BUNK",
+      "category": "BED",
+      "kind": "bed",
+      "width_mm": 1000,
+      "depth_mm": 2050,
+      "height_mm": 1750,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_STORAGE_NIGHTSTAND",
+      "category": "STORAGE",
+      "kind": "cabinet",
+      "width_mm": 450,
+      "depth_mm": 450,
+      "height_mm": 600,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_STORAGE_DRESSER",
+      "category": "STORAGE",
+      "kind": "cabinet",
+      "width_mm": 1200,
+      "depth_mm": 500,
+      "height_mm": 850,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_STORAGE_WARDROBE",
+      "category": "STORAGE",
+      "kind": "wardrobe",
+      "width_mm": 1800,
+      "depth_mm": 600,
+      "height_mm": 2200,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_STORAGE_LINEN",
+      "category": "STORAGE",
+      "kind": "cabinet",
+      "width_mm": 600,
+      "depth_mm": 450,
+      "height_mm": 1800,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_LIVING_SOFA_2",
+      "category": "LIVING",
+      "kind": "sofa",
+      "width_mm": 1700,
+      "depth_mm": 850,
+      "height_mm": 850,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_LIVING_SOFA_3",
+      "category": "LIVING",
+      "kind": "sofa",
+      "width_mm": 2200,
+      "depth_mm": 900,
+      "height_mm": 850,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_LIVING_SOFA_4",
+      "category": "LIVING",
+      "kind": "sofa",
+      "width_mm": 2800,
+      "depth_mm": 950,
+      "height_mm": 850,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_LIVING_ARMCHAIR",
+      "category": "LIVING",
+      "kind": "sofa",
+      "width_mm": 850,
+      "depth_mm": 850,
+      "height_mm": 850,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_LIVING_OTTOMAN",
+      "category": "LIVING",
+      "kind": "table",
+      "width_mm": 650,
+      "depth_mm": 650,
+      "height_mm": 450,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_LIVING_COFFEE_TABLE",
+      "category": "LIVING",
+      "kind": "table",
+      "width_mm": 1200,
+      "depth_mm": 600,
+      "height_mm": 450,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_LIVING_ROUND_TABLE",
+      "category": "LIVING",
+      "kind": "round",
+      "width_mm": 750,
+      "depth_mm": 750,
+      "height_mm": 450,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_LIVING_TV_CONSOLE",
+      "category": "LIVING",
+      "kind": "cabinet",
+      "width_mm": 1800,
+      "depth_mm": 450,
+      "height_mm": 550,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_DINING_CHAIR",
+      "category": "DINING",
+      "kind": "chair",
+      "width_mm": 480,
+      "depth_mm": 520,
+      "height_mm": 850,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_DINING_RECT_TABLE_4",
+      "category": "DINING",
+      "kind": "table",
+      "width_mm": 1200,
+      "depth_mm": 800,
+      "height_mm": 760,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_DINING_RECT_TABLE_6",
+      "category": "DINING",
+      "kind": "table",
+      "width_mm": 1800,
+      "depth_mm": 900,
+      "height_mm": 760,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_DINING_RECT_TABLE_8",
+      "category": "DINING",
+      "kind": "table",
+      "width_mm": 2400,
+      "depth_mm": 1000,
+      "height_mm": 760,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_DINING_ROUND_TABLE_4",
+      "category": "DINING",
+      "kind": "round",
+      "width_mm": 1100,
+      "depth_mm": 1100,
+      "height_mm": 760,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_DINING_STOOL",
+      "category": "DINING",
+      "kind": "chair",
+      "width_mm": 450,
+      "depth_mm": 480,
+      "height_mm": 1000,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_DINING_SIDEBOARD",
+      "category": "DINING",
+      "kind": "cabinet",
+      "width_mm": 1600,
+      "depth_mm": 450,
+      "height_mm": 850,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_OFFICE_DESK",
+      "category": "OFFICE",
+      "kind": "table",
+      "width_mm": 1400,
+      "depth_mm": 700,
+      "height_mm": 750,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_OFFICE_TASK_CHAIR",
+      "category": "OFFICE",
+      "kind": "chair",
+      "width_mm": 650,
+      "depth_mm": 650,
+      "height_mm": 1050,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_OFFICE_FILE_UNIT",
+      "category": "OFFICE",
+      "kind": "cabinet",
+      "width_mm": 450,
+      "depth_mm": 550,
+      "height_mm": 700,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_OFFICE_BOOKCASE",
+      "category": "OFFICE",
+      "kind": "cabinet",
+      "width_mm": 1000,
+      "depth_mm": 350,
+      "height_mm": 2000,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_OFFICE_MEETING_TABLE",
+      "category": "OFFICE",
+      "kind": "table",
+      "width_mm": 2400,
+      "depth_mm": 1100,
+      "height_mm": 760,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_KITCHEN_BASE_600",
+      "category": "KITCHEN",
+      "kind": "cabinet",
+      "width_mm": 600,
+      "depth_mm": 600,
+      "height_mm": 900,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_KITCHEN_BASE_900",
+      "category": "KITCHEN",
+      "kind": "cabinet",
+      "width_mm": 900,
+      "depth_mm": 600,
+      "height_mm": 900,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_KITCHEN_WALL_600",
+      "category": "KITCHEN",
+      "kind": "cabinet",
+      "width_mm": 600,
+      "depth_mm": 350,
+      "height_mm": 720,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_KITCHEN_PANTRY",
+      "category": "KITCHEN",
+      "kind": "wardrobe",
+      "width_mm": 600,
+      "depth_mm": 600,
+      "height_mm": 2200,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_KITCHEN_ISLAND",
+      "category": "KITCHEN",
+      "kind": "cabinet",
+      "width_mm": 1800,
+      "depth_mm": 900,
+      "height_mm": 900,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_KITCHEN_SINK_1",
+      "category": "KITCHEN",
+      "kind": "sink",
+      "width_mm": 600,
+      "depth_mm": 600,
+      "height_mm": 220,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_KITCHEN_SINK_2",
+      "category": "KITCHEN",
+      "kind": "sink",
+      "width_mm": 900,
+      "depth_mm": 600,
+      "height_mm": 220,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_KITCHEN_COOKTOP",
+      "category": "KITCHEN",
+      "kind": "cooktop",
+      "width_mm": 600,
+      "depth_mm": 550,
+      "height_mm": 60,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_KITCHEN_RANGE",
+      "category": "KITCHEN",
+      "kind": "cooktop",
+      "width_mm": 760,
+      "depth_mm": 650,
+      "height_mm": 900,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_KITCHEN_FRIDGE",
+      "category": "KITCHEN",
+      "kind": "fridge",
+      "width_mm": 900,
+      "depth_mm": 750,
+      "height_mm": 1800,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_KITCHEN_DISHWASHER",
+      "category": "KITCHEN",
+      "kind": "appliance",
+      "width_mm": 600,
+      "depth_mm": 600,
+      "height_mm": 850,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_KITCHEN_OVEN",
+      "category": "KITCHEN",
+      "kind": "appliance",
+      "width_mm": 600,
+      "depth_mm": 600,
+      "height_mm": 600,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_KITCHEN_MICROWAVE",
+      "category": "KITCHEN",
+      "kind": "appliance",
+      "width_mm": 500,
+      "depth_mm": 380,
+      "height_mm": 300,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_BATH_WC",
+      "category": "BATH",
+      "kind": "wc",
+      "width_mm": 380,
+      "depth_mm": 700,
+      "height_mm": 800,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_BATH_BASIN",
+      "category": "BATH",
+      "kind": "sink",
+      "width_mm": 550,
+      "depth_mm": 450,
+      "height_mm": 200,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_BATH_VANITY_900",
+      "category": "BATH",
+      "kind": "sink",
+      "width_mm": 900,
+      "depth_mm": 520,
+      "height_mm": 850,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_BATH_TUB",
+      "category": "BATH",
+      "kind": "bath",
+      "width_mm": 1700,
+      "depth_mm": 750,
+      "height_mm": 550,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_BATH_SHOWER_900",
+      "category": "BATH",
+      "kind": "shower",
+      "width_mm": 900,
+      "depth_mm": 900,
+      "height_mm": 2100,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_BATH_SHOWER_1200",
+      "category": "BATH",
+      "kind": "shower",
+      "width_mm": 1200,
+      "depth_mm": 900,
+      "height_mm": 2100,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_LAUNDRY_WASHER",
+      "category": "LAUNDRY",
+      "kind": "laundry",
+      "width_mm": 600,
+      "depth_mm": 650,
+      "height_mm": 900,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_LAUNDRY_DRYER",
+      "category": "LAUNDRY",
+      "kind": "laundry",
+      "width_mm": 600,
+      "depth_mm": 650,
+      "height_mm": 900,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "FURN_LAUNDRY_TUB",
+      "category": "LAUNDRY",
+      "kind": "sink",
+      "width_mm": 600,
+      "depth_mm": 600,
+      "height_mm": 900,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P",
+        "F",
+        "S"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    }
+  ]
+}

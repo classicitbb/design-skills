@@ -1,0 +1,544 @@
+{
+  "version": "0.2.0",
+  "domain": "landscape",
+  "units": "mm",
+  "license": "MIT",
+  "source_author": "Design Skills contributors",
+  "source_revision": "0.2.0",
+  "source_url": "https://github.com/classicitbb/design-skills",
+  "notes": "Original nominal concept dimensions. Not manufacturer, surveyed, plant species, hydraulic, electrical or clearance verification.",
+  "assets": [
+    {
+      "id": "LAND_PLANT_TREE_3M",
+      "category": "PLANT",
+      "kind": "tree",
+      "width_mm": 3000,
+      "depth_mm": 3000,
+      "height_mm": 4000,
+      "confidence": "assumed mature concept envelope (not specified species)",
+      "plan_origin": "centre",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_PLANT_TREE_5M",
+      "category": "PLANT",
+      "kind": "tree",
+      "width_mm": 5000,
+      "depth_mm": 5000,
+      "height_mm": 6000,
+      "confidence": "assumed mature concept envelope (not specified species)",
+      "plan_origin": "centre",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_PLANT_TREE_8M",
+      "category": "PLANT",
+      "kind": "tree",
+      "width_mm": 8000,
+      "depth_mm": 8000,
+      "height_mm": 10000,
+      "confidence": "assumed mature concept envelope (not specified species)",
+      "plan_origin": "centre",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_PLANT_PALM_3M",
+      "category": "PLANT",
+      "kind": "palm",
+      "width_mm": 3000,
+      "depth_mm": 3000,
+      "height_mm": 6000,
+      "confidence": "assumed mature concept envelope (not specified species)",
+      "plan_origin": "centre",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_PLANT_PALM_5M",
+      "category": "PLANT",
+      "kind": "palm",
+      "width_mm": 5000,
+      "depth_mm": 5000,
+      "height_mm": 10000,
+      "confidence": "assumed mature concept envelope (not specified species)",
+      "plan_origin": "centre",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_PLANT_SHRUB_075",
+      "category": "PLANT",
+      "kind": "shrub",
+      "width_mm": 750,
+      "depth_mm": 750,
+      "height_mm": 750,
+      "confidence": "assumed mature concept envelope (not specified species)",
+      "plan_origin": "centre",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_PLANT_SHRUB_150",
+      "category": "PLANT",
+      "kind": "shrub",
+      "width_mm": 1500,
+      "depth_mm": 1500,
+      "height_mm": 1500,
+      "confidence": "assumed mature concept envelope (not specified species)",
+      "plan_origin": "centre",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_PLANT_SHRUB_250",
+      "category": "PLANT",
+      "kind": "shrub",
+      "width_mm": 2500,
+      "depth_mm": 2500,
+      "height_mm": 2500,
+      "confidence": "assumed mature concept envelope (not specified species)",
+      "plan_origin": "centre",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_PLANT_GROUNDCOVER_500",
+      "category": "PLANT",
+      "kind": "shrub",
+      "width_mm": 500,
+      "depth_mm": 500,
+      "height_mm": 300,
+      "confidence": "assumed mature concept envelope (not specified species)",
+      "plan_origin": "centre",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_PLANT_PLANTER_900",
+      "category": "PLANT",
+      "kind": "planter",
+      "width_mm": 900,
+      "depth_mm": 450,
+      "height_mm": 500,
+      "confidence": "assumed mature concept envelope (not specified species)",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_PLANT_RAISED_BED",
+      "category": "PLANT",
+      "kind": "planter",
+      "width_mm": 1800,
+      "depth_mm": 1000,
+      "height_mm": 400,
+      "confidence": "assumed mature concept envelope (not specified species)",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_OUTDOOR_BENCH",
+      "category": "OUTDOOR",
+      "kind": "sofa",
+      "width_mm": 1500,
+      "depth_mm": 580,
+      "height_mm": 850,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_OUTDOOR_CHAIR",
+      "category": "OUTDOOR",
+      "kind": "chair",
+      "width_mm": 550,
+      "depth_mm": 650,
+      "height_mm": 850,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_OUTDOOR_LOUNGER",
+      "category": "OUTDOOR",
+      "kind": "bed",
+      "width_mm": 700,
+      "depth_mm": 2000,
+      "height_mm": 800,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_OUTDOOR_TABLE_4",
+      "category": "OUTDOOR",
+      "kind": "table",
+      "width_mm": 1200,
+      "depth_mm": 800,
+      "height_mm": 760,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_OUTDOOR_ROUND_TABLE",
+      "category": "OUTDOOR",
+      "kind": "round",
+      "width_mm": 1200,
+      "depth_mm": 1200,
+      "height_mm": 760,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_OUTDOOR_UMBRELLA",
+      "category": "OUTDOOR",
+      "kind": "round",
+      "width_mm": 2500,
+      "depth_mm": 2500,
+      "height_mm": 2400,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_OUTDOOR_BBQ",
+      "category": "OUTDOOR",
+      "kind": "cooktop",
+      "width_mm": 1200,
+      "depth_mm": 650,
+      "height_mm": 1050,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_HARDSCAPE_PAVER_600",
+      "category": "HARDSCAPE",
+      "kind": "table",
+      "width_mm": 600,
+      "depth_mm": 600,
+      "height_mm": 60,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_HARDSCAPE_STEP_STONE",
+      "category": "HARDSCAPE",
+      "kind": "round",
+      "width_mm": 500,
+      "depth_mm": 500,
+      "height_mm": 70,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_HARDSCAPE_CURB_SECTION",
+      "category": "HARDSCAPE",
+      "kind": "table",
+      "width_mm": 1000,
+      "depth_mm": 150,
+      "height_mm": 300,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_HARDSCAPE_GATE_LEAF",
+      "category": "HARDSCAPE",
+      "kind": "gate",
+      "width_mm": 1200,
+      "depth_mm": 100,
+      "height_mm": null,
+      "confidence": "nominal concept; verify product",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_DRAIN_GRATE_450",
+      "category": "DRAIN",
+      "kind": "grate",
+      "width_mm": 450,
+      "depth_mm": 450,
+      "height_mm": null,
+      "confidence": "symbol/nominal only; confirm product and design",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_DRAIN_CHANNEL_1000",
+      "category": "DRAIN",
+      "kind": "grate",
+      "width_mm": 1000,
+      "depth_mm": 200,
+      "height_mm": null,
+      "confidence": "symbol/nominal only; confirm product and design",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_DRAIN_ACCESS_COVER",
+      "category": "DRAIN",
+      "kind": "symbol_circle",
+      "width_mm": 600,
+      "depth_mm": 600,
+      "height_mm": null,
+      "confidence": "symbol/nominal only; confirm product and design",
+      "plan_origin": "centre",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_DRAIN_CATCH_BASIN",
+      "category": "DRAIN",
+      "kind": "grate",
+      "width_mm": 600,
+      "depth_mm": 600,
+      "height_mm": null,
+      "confidence": "symbol/nominal only; confirm product and design",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_IRRIGATION_VALVE_BOX",
+      "category": "IRRIGATION",
+      "kind": "symbol_rect",
+      "width_mm": 300,
+      "depth_mm": 450,
+      "height_mm": null,
+      "confidence": "symbol/nominal only; confirm product and design",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_IRRIGATION_HEAD",
+      "category": "IRRIGATION",
+      "kind": "symbol_circle",
+      "width_mm": 150,
+      "depth_mm": 150,
+      "height_mm": null,
+      "confidence": "symbol/nominal only; confirm product and design",
+      "plan_origin": "centre",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_IRRIGATION_CONTROLLER",
+      "category": "IRRIGATION",
+      "kind": "symbol_rect",
+      "width_mm": 250,
+      "depth_mm": 150,
+      "height_mm": null,
+      "confidence": "symbol/nominal only; confirm product and design",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_IRRIGATION_WATER_POINT",
+      "category": "IRRIGATION",
+      "kind": "symbol_circle",
+      "width_mm": 150,
+      "depth_mm": 150,
+      "height_mm": null,
+      "confidence": "symbol/nominal only; confirm product and design",
+      "plan_origin": "centre",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_LIGHT_BOLLARD",
+      "category": "LIGHT",
+      "kind": "symbol_circle",
+      "width_mm": 200,
+      "depth_mm": 200,
+      "height_mm": 900,
+      "confidence": "symbol/nominal only; confirm product and design",
+      "plan_origin": "centre",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_LIGHT_UPLIGHT",
+      "category": "LIGHT",
+      "kind": "symbol_circle",
+      "width_mm": 120,
+      "depth_mm": 120,
+      "height_mm": null,
+      "confidence": "symbol/nominal only; confirm product and design",
+      "plan_origin": "centre",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_LIGHT_PATH_LIGHT",
+      "category": "LIGHT",
+      "kind": "symbol_circle",
+      "width_mm": 160,
+      "depth_mm": 160,
+      "height_mm": 500,
+      "confidence": "symbol/nominal only; confirm product and design",
+      "plan_origin": "centre",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_LIGHT_WALL_LIGHT",
+      "category": "LIGHT",
+      "kind": "symbol_rect",
+      "width_mm": 200,
+      "depth_mm": 120,
+      "height_mm": null,
+      "confidence": "symbol/nominal only; confirm product and design",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_LIGHT_POLE",
+      "category": "LIGHT",
+      "kind": "symbol_circle",
+      "width_mm": 250,
+      "depth_mm": 250,
+      "height_mm": 3500,
+      "confidence": "symbol/nominal only; confirm product and design",
+      "plan_origin": "centre",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_UTILITY_SERVICE_BOX",
+      "category": "UTILITY",
+      "kind": "symbol_rect",
+      "width_mm": 450,
+      "depth_mm": 450,
+      "height_mm": null,
+      "confidence": "symbol/nominal only; confirm product and design",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_UTILITY_CLEANOUT",
+      "category": "UTILITY",
+      "kind": "symbol_circle",
+      "width_mm": 150,
+      "depth_mm": 150,
+      "height_mm": null,
+      "confidence": "symbol/nominal only; confirm product and design",
+      "plan_origin": "centre",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    },
+    {
+      "id": "LAND_UTILITY_EXTERIOR_SOCKET",
+      "category": "UTILITY",
+      "kind": "symbol_rect",
+      "width_mm": 150,
+      "depth_mm": 90,
+      "height_mm": null,
+      "confidence": "symbol/nominal only; confirm product and design",
+      "plan_origin": "back-edge centre; front +Y",
+      "views": [
+        "P"
+      ],
+      "clearance_status": "HOLD until actual geometry and applicable criterion verified"
+    }
+  ]
+}
